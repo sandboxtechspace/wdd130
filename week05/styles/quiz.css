@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form {
+    background-color: darkgray;
+    padding: 1rem;
+    margin: 1rem 0 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+input,
+textarea,
+select,
+button,
+code {
+    width: 460.5px;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+code {
+    display: block;
+    width: 350px;
+    background-color: #000;
+    color: #fff;
+    padding: 1rem;
+    margin: auto;
+}
+
+button {
+    background-color: royalblue;
+    color: white;
+    padding: 1rem;
+    border: dashed 2px royalblue;
+    border-radius: 10px;
+}
