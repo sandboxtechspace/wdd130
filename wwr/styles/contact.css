@@ -26,7 +26,6 @@ header {
 
 /* Body */
 body {
-    font-family: var(--body-font);
     color: var(--accent1-color);
 }
 
@@ -53,7 +52,7 @@ footer {
 .contact-us h1 {
     font-size: 32px;
     font-weight: normal;
-    margin-bottom: 0 auto;
+    margin-bottom: 0;
 }
 
 .contact-us p {
@@ -135,15 +134,17 @@ textarea {
     box-sizing: border-box;
 }
 
+.button {
+    width: 100%;
+}
+
 button[type="submit"] {
     width: 100%;
     height: 30px;
     padding: 6px;
-    background-color: #eee;
     border: 1px solid #888;
     border-radius: 4px;
     font-family: Arial, sans-serif;
-    font-size: 15px;
     cursor: pointer;
 }
 
@@ -223,9 +224,9 @@ article {
     padding: 8px;
 }
 
-.adventures {
+.employees {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 15px;
     padding: 20px;
     margin: 10px 0;
@@ -233,22 +234,22 @@ article {
     border: 1px solid #777;
 }
 
-.adventures h2 {
+.employees h2 {
     grid-column: 1 / -1;
     margin-bottom: 5px;
 }
 
-.adventures figure {
+.employees figure {
     margin: 0;
 }
 
-.adventures img {
-    width: 100%;
+.employees img {
+    width: 50%;
     height: 100px;
     object-fit: cover;
 }
 
-.adventures figcaption {
+.employees figcaption {
     font-size: 12px;
     padding: 5px;
 }
