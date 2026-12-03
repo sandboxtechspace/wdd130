@@ -4,17 +4,8 @@
     --secondary-color: #f4a261;
     --accent1-color: #164e63;
     --accent2-color: #e9c46a;
-    --heading-font: "Times New Roman", "Georgia" serif;
+    --heading-font: "Times New Roman", Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
-}
-
-header {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    align-items: center;
-    padding: 20px;
-    background-color: var(--primary-color);
-    color: var(--accent2-color)
 }
 
 /* CSS Reset */
@@ -27,6 +18,7 @@ header {
 /* Body */
 body {
     color: var(--accent1-color);
+    font-family: var(--body-font);
 }
 
 /* Header, Main and Footer */
@@ -38,12 +30,43 @@ footer {
     margin: 0 auto;
 }
 
+/* Header */
+header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+}
+
+/* Logo */
 .logo img {
     width: 90px;
     height: 80px;
     object-fit: contain;
 }
 
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Contact Information */
 .contact-us {
     text-align: center;
     margin: 10px 0;
@@ -52,7 +75,6 @@ footer {
 .contact-us h1 {
     font-size: 32px;
     font-weight: normal;
-    margin-bottom: 0;
 }
 
 .contact-us p {
@@ -60,6 +82,7 @@ footer {
     font-size: 13px;
 }
 
+/* Contact Section */
 .contact-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -68,14 +91,15 @@ footer {
     margin: 12px 5px 20px;
 }
 
+/* Google Map */
 .google-map iframe {
     width: 100%;
     height: 248px;
-    object-fit: cover;
     border: 1px solid #ccc;
     background-color: #eee;
 }
 
+/* Contact Form */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -104,6 +128,7 @@ textarea::placeholder {
     color: #aaa;
 }
 
+/* Radio Buttons */
 .radio-options {
     display: flex;
     flex-direction: column;
@@ -116,6 +141,7 @@ textarea::placeholder {
     gap: 5px;
 }
 
+/* Message Box */
 .message-row {
     align-items: start;
 }
@@ -130,28 +156,11 @@ textarea {
     padding: 6px;
     border: 1px solid #888;
     border-radius: 4px;
-    font-family: Arial, sans-serif;
+    font-family: var(--body-font);
     box-sizing: border-box;
 }
 
-.button {
-    width: 100%;
-}
-
-button[type="submit"] {
-    width: 100%;
-    height: 30px;
-    padding: 6px;
-    border: 1px solid #888;
-    border-radius: 4px;
-    font-family: Arial, sans-serif;
-    cursor: pointer;
-}
-
-button[type="submit"]:hover {
-    background-color: #075985;
-}
-
+/* Subscribe Checkbox */
 .subscribe {
     margin-left: 65px;
     font-size: 11px;
@@ -163,67 +172,26 @@ button[type="submit"]:hover {
     gap: 5px;
 }
 
-.employees {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    padding: 20px;
-    margin: 10px 0;
-    text-align: center;
-    border: 1px solid #777;
+/* Submit Button */
+.button {
+    width: 100%;
 }
 
-.employees h2 {
-    grid-column: 1 / -1;
-    margin-bottom: 5px;
+button[type="submit"] {
+    width: 100%;
+    height: 30px;
+    padding: 6px;
+    border: 1px solid #888;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    cursor: pointer;
 }
 
-.employee-figure {
-    display: flex;
-    justify-content: center;
-    gap: 90px;
+button[type="submit"]:hover {
+    background-color: var(--primary-color);
 }
 
-figure img {
-    width: 80px;
-    height: 68px;
-    object-fit: cover;
-    background-color: #ddd;
-}
-
-figcaption {
-    font-size: 12px;
-    margin-top: 2px;
-}
-
-/* Navigation */
-nav ul {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    list-style: none;
-}
-
-nav a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    padding: 10px 15px;
-}
-
-nav a:hover {
-    color: var(--secondary-color);
-}
-
-/* General spacing */
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
+/* Employees */
 .employees {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -254,6 +222,22 @@ article {
     padding: 5px;
 }
 
+/* Employee Figure Container */
+.employee-figure {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+/* General Spacing */
+nav,
+p,
+section,
+article {
+    margin: 16px;
+    padding: 8px;
+}
+
 /* Footer */
 footer {
     display: flex;
@@ -269,7 +253,7 @@ footer p {
     font-size: 13px;
 }
 
-/* Social media */
+/* Social Media */
 .socialmedia {
     display: flex;
     align-items: center;

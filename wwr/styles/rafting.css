@@ -4,17 +4,8 @@
     --secondary-color: #f4a261;
     --accent1-color: #164e63;
     --accent2-color: #e9c46a;
-    --heading-font: "Times New Roman", "Georgia" serif;
+    --heading-font: "Times New Roman", Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
-}
-
-header {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    align-items: center;
-    padding: 20px;
-    background-color: var(--primary-color);
-    color: var(--accent2-color)
 }
 
 /* CSS Reset */
@@ -39,16 +30,27 @@ footer {
     margin: 0 auto;
 }
 
-h1,
-h2 {
-    font-family: var(--heading-font);
-    color: var(--primary-color);
-    text-align: center;
+/* Header */
+header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
 }
 
 header img {
     width: 100px;
     height: auto;
+}
+
+/* Headings */
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    text-align: center;
 }
 
 /* Navigation */
@@ -70,9 +72,7 @@ nav a:hover {
     color: var(--secondary-color);
 }
 
-/* Headings */
-
-/* General spacing */
+/* General Spacing */
 nav,
 p,
 section,
@@ -81,7 +81,7 @@ article {
     padding: 8px;
 }
 
-/* Hero section */
+/* Hero Section */
 .hero {
     position: relative;
     height: 250px;
@@ -96,7 +96,7 @@ article {
     object-fit: cover;
 }
 
-/* Hero heading */
+/* Hero Heading */
 .hero h1 {
     position: absolute;
     top: 0;
@@ -107,7 +107,7 @@ article {
     background-color: rgba(22, 78, 99, 0.75);
 }
 
-/* Hero article */
+/* Hero Article */
 .hero article {
     position: absolute;
     top: 65px;
@@ -119,7 +119,7 @@ article {
     overflow: auto;
 }
 
-/* clients image */
+/* Hero Article Image */
 .hero article img {
     float: right;
     width: 70px;
@@ -127,24 +127,14 @@ article {
     margin-left: 12px;
 }
 
-/* article paragraph */
+/* Hero Article Paragraph */
 .hero article p {
     padding: 5px;
     line-height: 1.5;
     color: #111;
 }
 
-/* Sections */
-/*section {
-    padding: 20px;
-    text-align: center;
-}
-
-section h2 {
-    margin-bottom: 15px;
-    color: var(--primary-color);
-}*/
-
+/* History Section */
 .history {
     display: grid;
     grid-template-columns: 1fr 120px 1fr;
@@ -172,6 +162,7 @@ section h2 {
     font-size: 15px;
 }
 
+/* Adventures Section */
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -217,7 +208,7 @@ footer p {
     font-size: 13px;
 }
 
-/* Social media */
+/* Social Media */
 .socialmedia {
     display: flex;
     align-items: center;
